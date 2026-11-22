@@ -181,6 +181,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [invisit](https://invisit.dev/) - Cookieless web analytics that shows where visits come from (ChatGPT and other AI assistants included), which AI crawlers read your pages, plus funnels, heatmaps and an MCP server. Free plan. ([Demo](https://app.invisit.dev/demo)) `©` `SaaS`
 * [Highseat](https://highseat.com/) - Cookieless web analytics with revenue by source: connects to your payment provider and shows which traffic sources bring paying customers. Public API and MCP server. `©` `SaaS`
 * [Globatics](https://globatics.live) - Real-time web analytics on a live globe, cookieless by default. `©` `SaaS`
+* [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - EU-hosted web analytics without cookies by default or stored IP addresses, with goals, funnels, and Web Vitals. `©` `SaaS` `EU`
 
 ## Heatmap analytics
 **[`^        back to top        ^`](#)**
