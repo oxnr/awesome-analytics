@@ -277,7 +277,7 @@ Often there is no clear differentiation between social media management and anal
 * [Buffer](https://bufferapp.com/) - Social media publishing and analytics platform. `©` `SaaS`
 * [Topsy](http://topsy.com/) - Social analytics tool with search. `©` `SaaS`
 * [SocialBlade](http://socialblade.com/) - premiere YouTube statistics tracking. `©` `SaaS`
-* [Gedi](https://www.gedi.dev/) - Free social media analytics for Instagram, TikTok, and YouTube, with Instagram comment-to-DM for eligible professional accounts. `Free` `SaaS`
+* [Gedi](https://www.gedi.dev/) - Social analytics for connected Instagram, TikTok, and YouTube accounts; Free includes Instagram Insights for one professional account. Its separate 2,000 distinct-active-contact monthly limit is for messaging; eligible comment-to-DM depends on Meta access. `Free` `SaaS`
 * [Open Channel Stats](https://openchannelstats.com) - Browse real YouTube channels' full owner analytics — retention, CTR, traffic sources — published by the creators themselves, not estimated; connect your own free to compare. Daily refresh; each public channel exports as a documented SQLite file. `©` `SaaS`
 * [Hootsuite](https://hootsuite.com/) - Social media management dashbaord. `©` `SaaS`
 * [SocialBu](https://socialbu.com/) - AI-powered social media management and analytics platform with scheduling, monitoring, and automation. `©` `SaaS`
