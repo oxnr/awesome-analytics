@@ -291,6 +291,7 @@ Often there is no clear differentiation between social media management and anal
 * [LurkAPI](https://lurkapi.com) - Social media data API: public profiles, follower counts, posts and comments from TikTok, Instagram, YouTube, X, Reddit and 11 more platforms as JSON. `©` `SaaS`
 * [Social Fetch](https://www.socialfetch.dev) - Social media data API: public profiles, posts, comments and transcripts from TikTok, Instagram, YouTube, X, Reddit and LinkedIn as JSON. `©` `SaaS`
 * [Adspy](https://www.adspy.sh) - MCP server for researching brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT or Codex, answered with counts and dates (never spend or ROAS). `©` `SaaS`
+* [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Captures your own YouTube channel's Studio analytics (traffic sources with impressions and CTR, retention, audience, comments) into a local SQLite history, with a local dashboard, CSV/JSON/NDJSON export and a read-only MCP server for AI agents. Unofficial, not affiliated with YouTube or Google. `MIT` `Self-Hosted` `TypeScript`
 
 ## Developer analytics
 **[`^        back to top        ^`](#)**
