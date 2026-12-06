@@ -305,6 +305,7 @@ Often there is no clear differentiation between social media management and anal
 * [Haystack](https://usehaystack.io) - Metrics and insights for engineering teams `©` `SaaS`
 * [LogBrew](https://logbrew.co/) - Error tracking, logs, traces, metrics and product events for apps, with a free plan and an MCP server for AI coding agents. `©` `SaaS`
 * [Moiva.io](https://moiva.io/) - A dashboard with charts and graphs to evaluate and compare any npm package. `©` `SaaS`
+* [npm Registry Package Analytics MCP](https://github.com/theluckystrike/npm-registry-package-analytics-mcp) - Open-source MCP server for live npm package metadata, weekly download trends, version history, and deprecation checks with zero API keys. ([Source Code](https://github.com/theluckystrike/npm-registry-package-analytics-mcp)) `MIT`
 * [Plandek](https://plandek.com) - Metrics and insights for software delivery `©` `SaaS`
 * [Screenful](https://screenful.com/) - Visualise and share your project progress `©` `SaaS`
 * [Weave](https://weaveos.com/) - Engineering analytics for code output, review quality, and AI-tool usage and costs. `©` `SaaS`
