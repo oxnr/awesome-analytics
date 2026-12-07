@@ -205,6 +205,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [AnalyticsProof](https://analyticsproof.com/) - Automated tracking QA: replays recorded website journeys and alerts when a step's dataLayer push or GA4 hit changes, and checks which tools send data before cookie consent or after rejection. Free plan. `©` `SaaS` `EU`
 * [hypequery](https://hypequery.com) - Open-source embedded analytics layer for ClickHouse. Define metrics and dimensions once in TypeScript or Python, then serve them as type-safe queries, authenticated HTTP APIs, React hooks and MCP tools for AI agents from your own backend. ([Source Code](https://github.com/hypequery/hypequery)) `Apache-2.0` `TypeScript/Python`
 * [Trackingplan](https://www.trackingplan.com/) - Digital analytics agent that audits the tracking your site sends (hits, dataLayer, consent and tag manager changes) and answers questions about it, showing the queries behind each answer. Has an MCP server for AI assistants. `©` `SaaS`
+* [ga4-event-lint](https://github.com/stavares843/ga4-event-lint) - Checks Google Analytics 4 and Firebase Analytics events, parameters and user properties against Google's documented limits and reserved names, so a bad event fails in CI instead of being dropped or truncated in production. npm and Swift packages. `MIT` `TypeScript/Swift`
 
 ## Mobile analytics
 **[`^        back to top        ^`](#)**
