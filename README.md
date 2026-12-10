@@ -110,6 +110,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 
 * [ShieldLabs](https://shieldlabs.ai) - Traffic quality analytics with bot detection, visitor identification and risk signals by traffic source. ([Anonymity Checker](https://demo.shieldlabs.ai/anonymity-checker)) `©` `SaaS`
 * [Betterloop](https://betterloopai.com/) - Frontend analytics for rage clicks, dead controls, JavaScript errors and slow pages, with ranked insights accessible over MCP. Security and SEO findings use site audits or connected sources alongside the browser snippet. `©` `SaaS`
+* [A7s](https://a7s.ai/) - Lightweight (<2 KB) Rust + ClickHouse web analytics separating human visitors from AI crawlers and assistants, with zero-code revenue attribution, Google Search Console SEO radars, Cloudflare archiving, and a 41-tool remote MCP server. Free plan up to 100k monthly human pageviews across 5 sites. `©` `SaaS`
 
 ## Endpoints
 **[`^        back to top        ^`](#)**
