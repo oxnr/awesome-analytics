@@ -205,6 +205,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [AnalyticsProof](https://analyticsproof.com/) - Automated tracking QA: replays recorded website journeys and alerts when a step's dataLayer push or GA4 hit changes, and checks which tools send data before cookie consent or after rejection. Free plan. `©` `SaaS` `EU`
 * [hypequery](https://hypequery.com) - Open-source embedded analytics layer for ClickHouse. Define metrics and dimensions once in TypeScript or Python, then serve them as type-safe queries, authenticated HTTP APIs, React hooks and MCP tools for AI agents from your own backend. ([Source Code](https://github.com/hypequery/hypequery)) `Apache-2.0` `TypeScript/Python`
 * [Trackingplan](https://www.trackingplan.com/) - Digital analytics agent that audits the tracking your site sends (hits, dataLayer, consent and tag manager changes) and answers questions about it, showing the queries behind each answer. Has an MCP server for AI assistants. `©` `SaaS`
+* [AdCanary](https://adcanary.zybric.com) - Landing page tracking canary for PPC teams: follows a test gclid through every redirect, then checks Google Tag Manager, GA4, Google Ads, Meta Pixel and Consent Mode v2 signals on each client URL, with 6-hourly rechecks and Slack or email alerts. Free manual checks; paid agency plans. `©` `SaaS`
 
 ## Mobile analytics
 **[`^        back to top        ^`](#)**
