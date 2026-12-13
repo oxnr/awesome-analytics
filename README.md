@@ -292,6 +292,8 @@ Often there is no clear differentiation between social media management and anal
 * [Social Fetch](https://www.socialfetch.dev) - Social media data API: public profiles, posts, comments and transcripts from TikTok, Instagram, YouTube, X, Reddit and LinkedIn as JSON. `©` `SaaS`
 * [Adspy](https://www.adspy.sh) - MCP server for researching brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT or Codex, answered with counts and dates (never spend or ROAS). `©` `SaaS`
 
+* [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) - Adds views, likes and comments to a supplied list of Instagram Reel links. `©` `SaaS`
+
 ## Developer analytics
 **[`^        back to top        ^`](#)**
 
