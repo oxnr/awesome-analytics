@@ -104,6 +104,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 ## Website analytics
 **[`^        back to top        ^`](#)**
 
+* [Macaron](https://macaron.sh/) - Website analytics for traffic sources and exit pages, with [server-confirmed signup attribution](https://macaron.sh/docs/signup-attribution) for Better Auth and optional Stripe revenue by source. `©` `SaaS`
 * [KISSS](https://kis3.dev) - Very minimalistic (KISS) website statistics tool. ([Source Code](https://github.com/kis3/kis3)) `MIT` `Go`
 * [Umami](https://umami.is) - Umami is a simple, fast, privacy-focused alternative to Google Analytics. Umami is GDPR compliant. ([Source Code](https://github.com/umami-software/umami)) `MIT` `JavaScript`
 * [Vectr4](https://vectr4.com/) - Self-hosted web analytics with funnels and more. `©` `Self-Hosted` `Docker`
