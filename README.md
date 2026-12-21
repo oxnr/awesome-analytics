@@ -274,6 +274,7 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 * [Improvado](https://improvado.io/) - Marketing analytics platform that combines ad, web analytics and CRM data for cross-channel reporting and attribution, with an MCP server for AI agents. `©` `SaaS`
 * [Get MCP Ads](https://www.getmcpads.com) - Hosted MCP server that connects Claude, ChatGPT and other AI assistants to 16 ad and analytics sources, including Meta, Google Ads, TikTok, GA4 and Search Console; every write is previewed and confirmed first, and the Free plan is read-only. `©` `SaaS`
 * [500Toolbox UTM Link Builder](https://www.500toolbox.com/tools/marketing/utm-link-builder) - free UTM campaign URL builder with platform presets, live preview, auto formatting and bulk variants for any analytics platform that reads UTM parameters. `©` `SaaS`
+* [Findly.tools UTM Builder](https://findly.tools/free-tools/utm-builder) - free UTM link builder that shows the GA4 default channel group each tagged link lands in, from Google's published rules, flags tags GA4 would file as Unassigned, and builds one link per launch site or directory. `©` `SaaS`
 
 ## Social media analytics
 **[`^        back to top        ^`](#)**
