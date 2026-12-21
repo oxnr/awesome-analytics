@@ -205,6 +205,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 
 * [Keen.io](http://keen.io/) - custom-analytics API. `©` `SaaS`
 * [Popcorn Metrics](http://www.popcornmetrics.com/) - visual editor to capture events and send to other platforms. `©` `SaaS`
+* [TagZ](https://tagz.site/) - Scans a website's tracking tags (GA4, GTM, Meta, TikTok, Microsoft, consent) and reports missing or duplicate tags, tags that fire but send nothing, and what leaves the browser before and after the consent choice. Free scan without signup; paid plans re-check on a schedule. `©` `SaaS`
 * [Segment](https://segment.com/) - helps you integrate multiple app analytics tool with one piece of code. `©` `SaaS`
 * [Iteratively](https://iterative.ly/) - capture clean product analytics consistently across teams & platforms. `©` `SaaS`
 * [Analytics npm package](https://getanalytics.io/) - A lightweight, extendable analytics library designed to work with any third-party analytics provider to track page views, custom events, & identify users. Works in browsers & node.js. `©` `SaaS`
