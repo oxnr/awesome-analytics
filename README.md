@@ -112,6 +112,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [ShieldLabs](https://shieldlabs.ai) - Traffic quality analytics with bot detection, visitor identification and risk signals by traffic source. ([Anonymity Checker](https://demo.shieldlabs.ai/anonymity-checker)) `©` `SaaS`
 * [Betterloop](https://betterloopai.com/) - Frontend analytics for rage clicks, dead controls, JavaScript errors and slow pages, with ranked insights accessible over MCP. Security and SEO findings use site audits or connected sources alongside the browser snippet. `©` `SaaS`
 * [AgentCake](https://github.com/tartini-ai/agent-traffic-analytics) - A self-hosted AI agent traffic analytics platform. It records each visit as a session replay. `MIT` `Self-Hosted` `Python`
+* [Wildcard](https://trywildcard.ai/) - Website visitor identification and AI agent detection that shows which humans and AI agents visit a B2B site and which pages they view. `©` `SaaS`
 
 ## Endpoints
 **[`^        back to top        ^`](#)**
