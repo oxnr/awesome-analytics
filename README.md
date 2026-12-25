@@ -153,6 +153,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 * [GSC & GA4 Custom Regex Filters](https://meyilnet.github.io/gsc-custom-regex-filters/) - Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
+* [GSC PAP](https://gscpap.com/) - Hosted MCP server that lets Claude, ChatGPT and other AI assistants read your Google Search Console, GA4, Bing Webmaster Tools and PageSpeed data, with AI Overviews clicks, rank tracking and Search Console history kept past 16 months. Read-only and free. ([Plugin and Skills Source](https://github.com/aliarifsoydas/gsc-pap-claude-plugin)) `©` `SaaS`
 
 ## Privacy focused analytics
 **[`^        back to top        ^`](#)**
