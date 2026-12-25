@@ -153,6 +153,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 * [GSC & GA4 Custom Regex Filters](https://meyilnet.github.io/gsc-custom-regex-filters/) - Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
+* [Verpeak](https://verpeak.com/) - AI search visibility and citation analytics across 10 AI engines and 44 locales, with free browser SEO/GEO checkers (42 AI bots, `/llms.txt`, `/pricing.md`, JSON-LD), CC BY 4.0 benchmark data with stdlib `audit.py`, and a 6-tool read-only Remote MCP server. ([Open Data](https://github.com/verpeak/ai-crawlers-benchmark-2026), [Templates](https://github.com/verpeak/ai-search-json-ld-templates)) `©` `SaaS`
 
 ## Privacy focused analytics
 **[`^        back to top        ^`](#)**
