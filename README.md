@@ -254,6 +254,7 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 * [Liquid](https://onliquid.com/) - real-time mobile analytics, personalization, multivariate testing, audience segmentation and push. `©` `SaaS`
 * [OpenPanel](https://openpanel.dev) - OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting. `©` `Self-Hosted` `EU`
 * [Apparent](https://apparent.fyi/) - mobile app analytics for iOS and Android makers: live activity from its own SDK plus App Store Connect, Google Play and RevenueCat, all apps on one page. `©` `SaaS`
+* [IAP Break-Even](https://github.com/Dot1226/iap-break-even) - Estimates cash payback and maximum cost per install for subscription apps from conversion and churn assumptions, with optional local import of RevenueCat transaction exports. ([Calculator](https://dot1226.github.io/iap-break-even/cpi/)) `MIT` `TypeScript`
 
 ## App store analytics
 **[`^        back to top        ^`](#)**
