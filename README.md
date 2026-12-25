@@ -148,6 +148,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/web-analytics-marketing) - Website traffic and engagement (Similarweb) and Wayback Machine snapshots as tools AI agents can call through one Firecrawl API key, CLI or MCP server. `©` `SaaS`
 * [CiteReady](https://cite.shipbastion.com) - AI search visibility and citation readiness scanner auditing 10 AI crawlers (GPTBot, ClaudeBot, PerplexityBot), llms.txt compliance, and Schema.org JSON-LD entity graphs; free scan without signup, with open-source CLI. ([Source Code](https://github.com/zColdWater/citeready-cli)) `MIT` `SaaS`
 * [Marmalade](https://github.com/AlexjComeau/marmalade) - Open-source AI visibility tracker: asks ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI the questions your buyers ask, records which brands each answer names and cites, and ranks the pages to write or fix. ([Source Code](https://github.com/AlexjComeau/marmalade)) `MIT` `Self-Hosted` `Python`
+* [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 * [GSC & GA4 Custom Regex Filters](https://meyilnet.github.io/gsc-custom-regex-filters/) - Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
 
