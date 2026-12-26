@@ -206,6 +206,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [Globatics](https://globatics.live) - Real-time web analytics on a live globe, cookieless by default. `©` `SaaS`
 * [Pomelo Analytics](https://www.pomeloanalytics.com/en/) - Web analytics for one or many websites, with no measurement cookie and data hosted in Europe. ([Demo](https://app.pomeloanalytics.com/en/demo)) `©` `SaaS`
 * [Turba Digital](https://turba.digital/) - Cookieless web analytics with GA3-style reports: goals, funnels, user flow and segments. Has an MCP server for AI assistants. `©` `SaaS`
+* [FastAnalytics](https://fastanalytics.site/) - Cookieless web analytics hosted in the EU, with real-time visitors, goals, heatmaps and uptime/SSL monitoring. `©` `SaaS`
 
 ## Heatmap analytics
 **[`^        back to top        ^`](#)**
