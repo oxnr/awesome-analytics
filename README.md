@@ -153,6 +153,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 * [GSC & GA4 Custom Regex Filters](https://meyilnet.github.io/gsc-custom-regex-filters/) - Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
+* [QuickSummit CTR Device Mix Calculator](https://quicksummit.net/ctr-device-mix) - Enter Search Console clicks and impressions for two periods to separate the effects of shifts in impression share and changes in click-through rate by device. `Free` `Web`
 
 ## Privacy focused analytics
 **[`^        back to top        ^`](#)**
