@@ -285,6 +285,7 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 
 * [Adjust](http://adjust.com/) - open-source SDK with sophisticated analysis and campaign tracking. `©` `SaaS`
 * [Clickmeter](https://clickmeter.com) - analytics tool that helps you track marketing campaigns. `©` `SaaS`
+* [Findly.tools UTM Builder](https://findly.tools/free-tools/utm-builder) - free UTM link builder that shows the GA4 default channel group each tagged link lands in, from Google's published rules, flags tags GA4 would file as Unassigned, and builds one link per launch site or directory. `©` `SaaS`
 * [ClickTrail](https://www.npmjs.com/package/@vizuh/clicktrail) - Deterministic first-party attribution engine for UTMs, ad click IDs, referrers, and first/last touch. ([Source Code](https://github.com/vizuh/clicktrail-js)) `MIT` `TypeScript`
 * [HasOffers Mobile app tracking](http://www.mobileapptracking.com/) - attribution analytics platform. `©` `SaaS`
 * [AttriKit](https://attrikit.io/) - Web-to-app attribution for iOS and Android, with verified and matched attribution, aggregate estimates, and organic/unknown results; campaign recommendations account for costs. `©` `SaaS`
