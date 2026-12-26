@@ -153,7 +153,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 * [GSC & GA4 Custom Regex Filters](https://meyilnet.github.io/gsc-custom-regex-filters/) - Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
-* [AskSERP](https://askserp.com) - Hosted MCP server that gives AI assistants read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data. Closed source; 15 free lookups, then $99 once. `©` `SaaS`
+* [AskSERP](https://askserp.com) - Hosted MCP server that gives AI assistants read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data. Closed source; 15 free lookups, then a one-time payment. `©` `SaaS`
 
 ## Privacy focused analytics
 **[`^        back to top        ^`](#)**
