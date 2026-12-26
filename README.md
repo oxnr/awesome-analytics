@@ -314,6 +314,7 @@ Often there is no clear differentiation between social media management and anal
 * [Topsy](http://topsy.com/) - Social analytics tool with search. `©` `SaaS`
 * [SocialBlade](http://socialblade.com/) - premiere YouTube statistics tracking. `©` `SaaS`
 * [Gedi](https://www.gedi.dev/) - Social analytics for connected Instagram, TikTok, and YouTube accounts; Free includes Instagram Insights for one professional account. Its separate 2,000 distinct-active-contact monthly limit is for messaging; eligible comment-to-DM depends on Meta access. `Free` `SaaS`
+* [FeedMCP](https://feedmcp.com/) - Read-only API and hosted MCP server for public social data: post metrics, comments, creator stats and trending lists from 21 platforms, including Xiaohongshu, Douyin, WeChat, TikTok and YouTube. Pay per call. `©` `SaaS`
 * [Open Channel Stats](https://openchannelstats.com) - Browse real YouTube channels' full owner analytics — retention, CTR, traffic sources — published by the creators themselves, not estimated; connect your own free to compare. Daily refresh; each public channel exports as a documented SQLite file. `©` `SaaS`
 * [Hootsuite](https://hootsuite.com/) - Social media management dashbaord. `©` `SaaS`
 * [OffMedian](https://offmedian.com/) - Find public X posts that outperform the author's usual reach by comparing views with the median for their recent posts. `©` `SaaS`
