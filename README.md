@@ -335,6 +335,7 @@ Often there is no clear differentiation between social media management and anal
 
 * [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) - Adds views, likes and comments to a supplied list of Instagram Reel links. `©` `SaaS`
 * [TranscriptFetch](https://transcriptfetch.com) - Transcript API for YouTube, TikTok and Instagram videos with timestamps, plus YouTube search, channel and playlist listings, as JSON. `©` `SaaS`
+* [DataRoute](https://dataroute.dev) - Unified public data API gateway and Streamable HTTP MCP hub covering 20 live routes across social platforms (X, Reddit, YouTube, TikTok, Instagram), site intelligence (DNS/TLS/RDAP, Tranco/Majestic ranks), web capture, and Google SERP with HTTP 200-only USD billing. ([MCP Repo](https://github.com/dataroute-dev/dataroute-mcp)) `©` `SaaS`
 
 ## Developer analytics
 **[`^        back to top        ^`](#)**
