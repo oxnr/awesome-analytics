@@ -307,6 +307,7 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 
 Often there is no clear differentiation between social media management and analytics as most the tools provide analytics.
 
+* [Maestro Ad Watch](https://maestrogtm.com/ad-watch/) - Compares ad formats and calls to action across two advertisers on LinkedIn or Meta. Samples up to 10 recent ads per advertiser and exports the records as CSV. `Free` `SaaS`
 * [Brandwatch](http://www.brandwatch.com/) - Social media monitoring and analytics. `©` `SaaS`
 * [Falconsocial](http://www.falconsocial.com/) - communications platform built on social media with analytics. `©` `SaaS`
 * [Quintly](https://www.quintly.com/) - web-based tool to help you track, benchmark and optimize your social media performance. `©` `SaaS`
