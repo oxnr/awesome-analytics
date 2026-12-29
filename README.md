@@ -335,6 +335,7 @@ Often there is no clear differentiation between social media management and anal
 
 * [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) - Adds views, likes and comments to a supplied list of Instagram Reel links. `©` `SaaS`
 * [TranscriptFetch](https://transcriptfetch.com) - Transcript API for YouTube, TikTok and Instagram videos with timestamps, plus YouTube search, channel and playlist listings, as JSON. `©` `SaaS`
+* [SocialScrape](https://socialscrape.dev) - Social media data API: profiles, posts, comments, search, ad libraries and transcripts from 29 platforms, returned in one JSON format. `©` `SaaS`
 
 ## Developer analytics
 **[`^        back to top        ^`](#)**
