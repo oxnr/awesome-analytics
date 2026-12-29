@@ -92,6 +92,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [North Metric](https://www.northmetric.io/) - Churn analytics for SaaS on Stripe. Scores each customer's churn risk and ranks them by revenue at risk. `©` `SaaS`
 * [saas-mrr-cohort-nrr-cli](https://github.com/hanzili/saas-mrr-cohort-nrr-cli) - Zero-dependency, 100% offline Node.js CLI and ESM library for SaaS MRR/ARR waterfalls ($0.00 reconciliation), acquisition-month NRR/GRR cohort matrices, Stripe/Chargebee/Paddle CSV normalization, customer concentration (HHI), and Rule of 40 unit economics. `MIT` `Node.js`
 * [ad-math-utils](https://github.com/HMadae/ad-math-utils) - Zero-dependency JavaScript/TypeScript and Python library for e-commerce ad math: break-even ROAS, target CPA, A/B test sample size, and cost-cap budget checks. `MIT` `TypeScript/Python`
+* [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python CLI for exact decimal .NET banker's rounding versus SQL Server ROUND() batch reconciliation across CSV, TSV, and JSON files (stdlib-only for rounding and SHA-256 manifest checks; optional cryptography extra for Ed25519 signatures). `MIT` `Python`
 
   
 
