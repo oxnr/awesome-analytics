@@ -335,6 +335,7 @@ Often there is no clear differentiation between social media management and anal
 
 * [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) - Adds views, likes and comments to a supplied list of Instagram Reel links. `©` `SaaS`
 * [TranscriptFetch](https://transcriptfetch.com) - Transcript API for YouTube, TikTok and Instagram videos with timestamps, plus YouTube search, channel and playlist listings, as JSON. `©` `SaaS`
+* [UpvotePulse](https://upvotepulse.com/) - Read-only public Reddit data API and hosted MCP server for subreddit posts, nested comment trees, keyword search, author snapshots, private Atom 1.0 feeds, and HMAC-SHA256 webhooks; includes a recurring cardless free developer tier (12,500 credits / 50 requests per month). Unaffiliated with Reddit, Inc. `©` `SaaS`
 
 ## Developer analytics
 **[`^        back to top        ^`](#)**
