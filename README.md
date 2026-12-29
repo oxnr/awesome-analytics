@@ -173,6 +173,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [Simplytics](https://simplytics.dev) - Hosted, cookieless web analytics for $12 a year, with unlimited sites and pageviews. `©` `SaaS`
 * [Privatus Analytics](https://privatusanalytics.com) - Privacy-friendly, cookie-free web analytics. No cookies, fingerprinting or stored IP addresses, and known bots are filtered out. `©` `SaaS`
 * [DotRelay](https://dotrelay.app/) - Under-2 KB (1,836 B gzipped) cookie-less web analytics on Cloudflare's edge with built-in server-side Meta CAPI and TikTok Events API conversion relay, WhatsApp click tracking, and a hosted remote MCP server. ([Source Code](https://github.com/getdotrelay/tracker)) `©` `SaaS`
+* [Ometra](https://ometra.io/) - Cookieless web analytics with aggregate heatmaps, release markers and a read-only MCP server for AI assistants. No stored raw IPs, hosted in Canada. Free plan. `©` `SaaS`
 * [Fathom](https://usefathom.com/) - Fathom Analytics provides simple, useful websites stats without tracking or storing personal data of your users `©` `SaaS`
 * [Fathom Lite](https://github.com/usefathom/fathom) - Fathom Lite, a lightweight version of Fathom Analytics `MIT` `Self-Hosted`
 * [Owlytics](https://kyrylo.org/owlytics) - Small, cookieless web analytics with one Rust executable and one SQLite database. No stored raw IP addresses. ([Source Code](https://github.com/kyrylo/owlytics)) `MIT` `Self-Hosted` `Rust`
