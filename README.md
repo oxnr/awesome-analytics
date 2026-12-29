@@ -131,6 +131,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 ## SEO
 **[`^        back to top        ^`](#)**
 * [AI Crawler Robots & llms.txt Linter](https://github.com/blureshot/ai-crawler-robots-llms-linter) - Shows which robots.txt rule applies to each crawler and path and checks llms.txt for malformed links and headings. `MIT` `JavaScript`
+* [Canonry](https://canonry.ai/open-source-platform) - Self-hosted AI SEO and AEO platform that combines brand mentions with server-side AI crawler and user-triggered fetch analytics, AI referral visits, Search Console, GA4, ads and agent-led audits and approved actions. ([Source Code](https://github.com/Canonry/canonry)) `MIT` `Self-Hosted` `TypeScript`
 * [AuditorIA](https://landing-five-dusky-44.vercel.app) - Free automated SEO audit for local businesses. Detects HTTPS, meta tags, Schema markup, viewport, and phone visibility in 30 seconds. No registration required. `©` `SaaS`
 * [SearchApi](https://www.searchapi.io/) - Real-time SERP API: Google web, Maps, Shopping, News, Images and Trends, plus Bing, YouTube, Amazon and other engines, returned as structured JSON with organic positions, ads, AI Overviews and related questions, for rank tracking, keyword research and competitor monitoring. Also offers an MCP server for AI agents. `©` `SaaS`
 * [ProfitSearcher Keyword Trends](https://www.profitsearcher.com/en/keywords) - Compare consecutive seven-day averages of U.S. Google Trends interest for selected software and calculator keywords. Includes dates and a link to the source. `©` `SaaS`
