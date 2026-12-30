@@ -312,6 +312,7 @@ Often there is no clear differentiation between social media management and anal
 * [Quintly](https://www.quintly.com/) - web-based tool to help you track, benchmark and optimize your social media performance. `©` `SaaS`
 * [Buffer](https://bufferapp.com/) - Social media publishing and analytics platform. `©` `SaaS`
 * [Topsy](http://topsy.com/) - Social analytics tool with search. `©` `SaaS`
+* [ScrapingRabbit](https://scrapingrabbit.com/apis) - Social media data API: public profile stats from TikTok, Instagram, YouTube, X, Threads, Bluesky, Pinterest, Snapchat, Twitch and Telegram as JSON, plus comments and transcripts from TikTok and YouTube. `©` `SaaS`
 * [SocialBlade](http://socialblade.com/) - premiere YouTube statistics tracking. `©` `SaaS`
 * [Gedi](https://www.gedi.dev/) - Social analytics for connected Instagram, TikTok, and YouTube accounts; Free includes Instagram Insights for one professional account. Its separate 2,000 distinct-active-contact monthly limit is for messaging; eligible comment-to-DM depends on Meta access. `Free` `SaaS`
 * [Open Channel Stats](https://openchannelstats.com) - Browse real YouTube channels' full owner analytics — retention, CTR, traffic sources — published by the creators themselves, not estimated; connect your own free to compare. Daily refresh; each public channel exports as a documented SQLite file. `©` `SaaS`
