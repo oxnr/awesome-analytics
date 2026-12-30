@@ -206,6 +206,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [Globatics](https://globatics.live) - Real-time web analytics on a live globe, cookieless by default. `©` `SaaS`
 * [Pomelo Analytics](https://www.pomeloanalytics.com/en/) - Web analytics for one or many websites, with no measurement cookie and data hosted in Europe. ([Demo](https://app.pomeloanalytics.com/en/demo)) `©` `SaaS`
 * [Turba Digital](https://turba.digital/) - Cookieless web analytics with GA3-style reports: goals, funnels, user flow and segments. Has an MCP server for AI assistants. `©` `SaaS`
+* [Gizmo Analytics](https://gizmoanalytics.io/) - Cookieless web analytics for people with many websites: unlimited sites on every plan, and an MCP server so Claude or Cursor can install it and read the numbers. Free up to 10,000 events a month. `©` `SaaS`
 
 ## Heatmap analytics
 **[`^        back to top        ^`](#)**
