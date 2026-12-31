@@ -153,6 +153,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 * [GSC & GA4 Custom Regex Filters](https://meyilnet.github.io/gsc-custom-regex-filters/) - Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
+* [White Label Broken Link Reports](https://linkreports.pitufo-holdings.de/broken-link-reports-for-agencies/) - Monthly PDF per client website for web agencies: broken links, the pages they are on, and what is new or fixed since the last report. Carries the agency's name and logo. $19 a month for up to 5 websites, plus tax. `©` `SaaS`
 
 ## Privacy focused analytics
 **[`^        back to top        ^`](#)**
