@@ -325,6 +325,7 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 * [500Toolbox UTM Link Builder](https://www.500toolbox.com/tools/marketing/utm-link-builder) - free UTM campaign URL builder with platform presets, live preview, auto formatting and bulk variants for any analytics platform that reads UTM parameters. `©` `SaaS`
 * [Field Note Tools UTM Builder](https://fieldnote-tools.site/en/web/utm-builder/) - free GA4 campaign URL builder that checks required fields, flags inconsistent values such as capital letters and spaces, and replaces any existing UTM tags while keeping other query parameters. No sign-up, runs in the browser. `©` `SaaS`
 * [PulsePanda Bulk UTM Builder](https://pulsepanda.dev/tools/bulk-utm-builder) - free browser tool that tags a whole CSV of links at once and flags inconsistent UTM values in links you already use. No signup. `©` `SaaS`
+* [Pilot](https://pilot.braike.com/en) - Paid media analysis across Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads and other ad platforms, with GA4 and Search Console: wasted spend, budget pacing and spend concentration, in its own app or from AI assistants through a hosted MCP server. The MCP server has a free, read-only plan for one ad account. `©` `SaaS`
 
 ## Social media analytics
 **[`^        back to top        ^`](#)**
