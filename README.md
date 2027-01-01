@@ -99,6 +99,8 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 ## Real-time
 **[`^        back to top        ^`](#)**
 
+* [datapuppy](https://github.com/mdijkstra-oss/datapuppy) - Real-time log explorer that runs in a terminal. Reads JSON access and app logs from files or pipes, with filter autocomplete and a zoomable chart of lines and errors. ([Source Code](https://github.com/mdijkstra-oss/datapuppy)) `MIT` `Go`
+
 * [GoAccess](http://goaccess.io/) - Real-time web log analyzer and interactive viewer that runs in a terminal. ([Source Code](https://github.com/allinurl/goaccess)) `GPL-2.0` `C`
 
 * [VisitorPing](https://visitorping.com/) - Live website visitor dashboard with iPhone notifications for incoming visits. `©` `SaaS`
