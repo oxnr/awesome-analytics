@@ -153,6 +153,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
 
 * [GSC & GA4 Custom Regex Filters](https://meyilnet.github.io/gsc-custom-regex-filters/) - Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
+* [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) - Open-source CLI (`gtfa`) and local MCP server (`gtfa-mcp`) for Google Trends search interest, related queries, and regional daily search-volume estimates calibrated against open Google Ads Keyword Planner anchors. ([Source Code](https://github.com/meka-im/google-trends-for-agent)) `MIT` `TypeScript`
 
 ## Privacy focused analytics
 **[`^        back to top        ^`](#)**
