@@ -114,6 +114,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 * [Vectr4](https://vectr4.com/) - Self-hosted web analytics with funnels and more. `©` `Self-Hosted` `Docker`
 * [OpenPanel](https://openpanel.dev) - OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting. `©` `Self-Hosted` `EU`
 
+* [Ecom Tech Stack Detector](https://github.com/kkhomej33-netizen/ecom-tech-stack-detector) - Zero-dependency Python CLI and GitHub Action that detects Shopify/WooCommerce, Web Pixels 2.0, and 70+ ad pixels and SaaS stacks via bounded HTTP streaming. `MIT` `Python`
 * [ShieldLabs](https://shieldlabs.ai) - Traffic quality analytics with bot detection, visitor identification and risk signals by traffic source. ([Anonymity Checker](https://demo.shieldlabs.ai/anonymity-checker)) `©` `SaaS`
 * [Betterloop](https://betterloopai.com/) - Frontend analytics for rage clicks, dead controls, JavaScript errors and slow pages, with ranked insights accessible over MCP. Security and SEO findings use site audits or connected sources alongside the browser snippet. `©` `SaaS`
 * [Lundot](https://lundot.com) - Joins page visits, Search Console metrics, verified AI crawler hits and LLM mention rates on one row per page. `©` `SaaS`
@@ -309,6 +310,7 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 * [Findly.tools UTM Builder](https://findly.tools/free-tools/utm-builder) - free UTM link builder that shows the GA4 default channel group each tagged link lands in, from Google's published rules, flags tags GA4 would file as Unassigned, and builds one link per launch site or directory. `©` `SaaS`
 * [ClickTrail](https://www.npmjs.com/package/@vizuh/clicktrail) - Deterministic first-party attribution engine for UTMs, ad click IDs, referrers, and first/last touch. ([Source Code](https://github.com/vizuh/clicktrail-js)) `MIT` `TypeScript`
 * [HasOffers Mobile app tracking](http://www.mobileapptracking.com/) - attribution analytics platform. `©` `SaaS`
+* [AdLeakGuard ROI Calculator](https://kkhomej33-netizen.github.io/noctua-open-index/tools/ad-leak-roi-calculator.html) - Free browser-only Shopify and WooCommerce ad-spend leakage ROI estimator anchored to a 3,000-store empirical benchmark (OOS products, dead landing pages, pixel conflicts). No sign-up, runs locally in the browser. `©` `SaaS`
 * [UTM Relay](https://utmrelay.com/) - Copies first- and last-touch UTM parameters, ad click IDs and the landing page into hidden fields on Jotform, Tally, Typeform, Webflow and HTML forms. Visit data stays in the visitor's browser until the form is sent. Free for one form per site. `©` `SaaS`
 * [AttriKit](https://attrikit.io/) - Web-to-app attribution for iOS and Android, with verified and matched attribution, aggregate estimates, and organic/unknown results; campaign recommendations account for costs. `©` `SaaS`
 * [WhichPost](https://whichpost.app/) - See which creator posts brought paying customers, from a read-only Stripe or RevenueCat connection, with a range on every result. `©` `SaaS`
