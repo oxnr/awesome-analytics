@@ -324,6 +324,7 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 * [Get MCP Ads](https://www.getmcpads.com) - Hosted MCP server that connects Claude, ChatGPT and other AI assistants to 16 ad and analytics sources, including Meta, Google Ads, TikTok, GA4 and Search Console; every write is previewed and confirmed first, and the Free plan is read-only. `©` `SaaS`
 * [500Toolbox UTM Link Builder](https://www.500toolbox.com/tools/marketing/utm-link-builder) - free UTM campaign URL builder with platform presets, live preview, auto formatting and bulk variants for any analytics platform that reads UTM parameters. `©` `SaaS`
 * [Field Note Tools UTM Builder](https://fieldnote-tools.site/en/web/utm-builder/) - free GA4 campaign URL builder that checks required fields, flags inconsistent values such as capital letters and spaces, and replaces any existing UTM tags while keeping other query parameters. No sign-up, runs in the browser. `©` `SaaS`
+* [PixelPing](https://github.com/ThetisEliza/pixelping-extension) - Open-source browser side-panel extension to inspect ad landing page 301/302 redirects, dropped UTM/GCLID/FBCLID/TTCLID params, and 9 ad & analytics pixels locally. `MIT` `TypeScript`
 * [PulsePanda Bulk UTM Builder](https://pulsepanda.dev/tools/bulk-utm-builder) - free browser tool that tags a whole CSV of links at once and flags inconsistent UTM values in links you already use. No signup. `©` `SaaS`
 
 ## Social media analytics
